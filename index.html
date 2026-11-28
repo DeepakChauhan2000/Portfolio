@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deepak Singh Chauhan | Data Analyst, MIS & Reporting</title>
+<meta name="description" content="Data Analyst with 5+ years in audit operations, reconciliation, MIS reporting, Excel automation and Power BI. Based in Gurgaon, Haryana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3eb;--surface:#fffefa;--ink:#28342c;--muted:#667166;--line:#e3dfd2;--accent:#205744;--accent2:#b88746;--accent-ink:#fffefa;--flag:#a84935;--flag-bg:#f7e9e3;--ok:#39714e;--ok-bg:#e7f1e8;--shadow:0 14px 36px rgba(40,52,44,.08);color-scheme:light;
+--head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161d18;--surface:#222c25;--ink:#f3efe6;--muted:#bdc2b9;--line:#414940;--accent:#d6b06a;--accent2:#d6b06a;--accent-ink:#161d18;--flag:#e6a18b;--flag-bg:#422f29;--ok:#9bd4aa;--ok-bg:#263a31;--shadow:0 12px 32px rgba(0,0,0,.28);color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#161d18;--surface:#222c25;--ink:#f3efe6;--muted:#bdc2b9;--line:#414940;--accent:#d6b06a;--accent2:#d6b06a;--accent-ink:#161d18;--flag:#e6a18b;--flag-bg:#422f29;--ok:#9bd4aa;--ok-bg:#263a31;--shadow:0 12px 32px rgba(0,0,0,.28);color-scheme:dark;}
+html{scroll-padding-top:4.5rem;scroll-behavior:smooth;height:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:radial-gradient(ellipse at 12% 0,rgba(32,87,68,.06),transparent 34rem),var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);overflow-x:hidden}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:1.5rem;position:relative;padding-bottom:.6rem}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:3.5rem;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+h3{font-size:1.2rem}
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:30}
+.nav{position:sticky;top:0;z-index:20;background:rgba(22,29,24,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.8rem;padding-bottom:.8rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.65rem;font:700 1.1rem var(--head)}
+.brand::before{content:"D";display:grid;place-items:center;width:2rem;height:2rem;border-radius:.6rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fffefa;font:800 .95rem var(--head);box-shadow:0 5px 12px rgba(32,87,68,.2)}
+.nav nav a{margin-left:1.1rem;color:var(--muted);text-decoration:none;font-size:.95rem;transition:color .2s}
+.nav nav a:hover{color:var(--accent2)}
+.hero{position:relative;overflow:hidden;color:var(--ink);background:radial-gradient(circle at 78% 12%,rgba(184,135,70,.15),transparent 25rem),linear-gradient(125deg,#161d18 0%,#202a23 58%,#25392e 100%);padding:5rem 0 5.5rem}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;animation:float 14s ease-in-out infinite}
+.b1{width:22rem;height:22rem;background:#63836f;top:-6rem;right:-4rem;opacity:.28}
+.b2{width:16rem;height:16rem;background:#b88746;bottom:-6rem;left:30%;animation-delay:-5s;opacity:.18}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-30px,30px) scale(1.12)}}
+.hero .wrap{position:relative;display:grid;gap:2.5rem;grid-template-columns:1fr;align-items:center}
+@media(min-width:56rem){.hero .wrap{grid-template-columns:1.1fr 1fr}}
+.hello{display:inline-block;padding:.3rem .9rem;border:1px solid rgba(214,176,106,.35);border-radius:2rem;color:#f0d9a9;background:rgba(255,255,255,.06);font-size:.95rem;margin-bottom:1.2rem}
+.hello i{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:#b88746;margin-right:.5rem;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(184,135,70,.55)}100%{box-shadow:0 0 0 .7rem rgba(184,135,70,0)}}
+h1{font-size:clamp(2rem,4.8vw,3.3rem);font-weight:800;letter-spacing:-.02em}
+.swap{display:block;color:#e3c47e;height:1.15em;overflow:hidden}
+.swap span{display:block;animation:wordin .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes wordin{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
+.role{color:var(--muted);margin:1.2rem 0 1.6rem;max-width:34rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:.55rem;font-weight:500;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer;font-family:var(--body);font-size:1rem;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(32,87,68,.2)}
+.btn.alt{background:transparent;color:var(--accent)}
+.hero .btn{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.hero .btn.alt{background:rgba(214,176,106,.08);color:#e3c47e;border-color:rgba(214,176,106,.45)}
+.ledger{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:.9rem;padding:1.1rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.ledger:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(40,52,44,.13)}
+.ledger-h{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.5rem}
+.ledger-h strong{font-family:var(--head)}
+.ledger small{color:var(--muted)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.5rem;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:500;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr{animation:rowin .5s both}
+@keyframes rowin{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+tr.var td{background:var(--flag-bg);animation:flash .7s}
+tr.ok td{background:var(--ok-bg)}
+@keyframes flash{0%{background:transparent}40%{background:var(--accent2)}100%{background:var(--flag-bg)}}
+tr.var .st{color:var(--flag);font-weight:500}
+tr.ok .st{color:var(--ok);font-weight:500}
+.tally{margin:.8rem 0;min-height:1.6em;color:var(--muted)}
+section{padding:4rem 0}
+.alt-bg{background:var(--surface)}
+.lead{max-width:44rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1.25rem;margin-top:2rem}
+.stat{background:linear-gradient(145deg,var(--surface),var(--bg));border:1px solid var(--line);border-radius:.8rem;padding:1.2rem;border-bottom:4px solid var(--accent)}
+.stat:nth-child(2){border-bottom-color:var(--accent2)}
+.stat b{display:block;font:800 2.6rem var(--head)}
+.stat span{color:var(--muted)}
+.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line)}
+.tl>li{position:relative;padding-bottom:2rem}
+.tl>li::before{content:"";position:absolute;left:calc(-1.6rem - 8px);top:.35rem;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--bg)}
+.tl .card{background:var(--surface);border:1px solid var(--line);border-radius:.8rem;padding:1.2rem 1.3rem;box-shadow:var(--shadow);max-width:48rem;transition:transform .25s}
+.tl .card:hover{transform:translateX(6px)}
+.when{color:var(--accent);font-weight:500;font-size:.95rem;margin:.2rem 0 .7rem}
+.card ul{margin:0;padding-left:1.1rem}
+.card li{padding-bottom:.35rem}
+.skills,.proj{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.tile{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:.85rem;padding:1.25rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.tile:nth-child(even){border-top-color:var(--accent2)}
+.tile:hover{transform:translateY(-4px);box-shadow:0 20px 46px rgba(40,52,44,.13)}
+.tile h3{margin-bottom:.5rem}
+.tile p{margin:0;color:var(--muted)}
+.excess{color:var(--accent);font-weight:500}
+.alt-bg .tile{background:var(--bg)}
+.project-visual{display:block;width:100%;height:auto;margin-bottom:1rem;border:1px solid var(--line);border-radius:.75rem;background:var(--surface)}
+.project-video{display:block;width:100%;margin-bottom:1rem;border-radius:.6rem;background:#1f2b24;aspect-ratio:16/9}
+.marq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:.8rem;width:max-content;animation:scrollx 32s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.track span{background:var(--surface);border:1px solid var(--line);border-radius:2rem;padding:.55rem 1.3rem;font-weight:500;white-space:nowrap}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.contact{text-align:center;color:var(--ink);background:radial-gradient(circle at 80% 10%,rgba(184,135,70,.12),transparent 25rem),linear-gradient(125deg,#161d18,#202a23 58%,#25392e)}
+.contact h2::after{left:50%;transform:translateX(-50%)}
+.contact p{max-width:34rem;margin:0 auto 1.5rem;color:var(--muted)}
+.contact .btns{justify-content:center}
+.contact .btn{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.contact .btn.alt{background:rgba(214,176,106,.08);color:#e3c47e;border-color:rgba(214,176,106,.45)}
+footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem;text-align:center}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+
+.me{display:flex;align-items:center;gap:1.1rem;margin-bottom:1.5rem}
+.ph{position:relative;flex:none;width:7rem;height:7rem}
+.ph::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#205744,#d6b06a,#205744);animation:spin 6s linear infinite}
+.ph img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);border-radius:50%;object-fit:cover;object-position:center 25%;display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+.me strong{display:block;font:700 1.25rem var(--head)}
+.me span{display:block;color:var(--muted);font-size:.95rem}
+.social{display:flex;gap:1.2rem;margin-top:1.3rem;flex-wrap:wrap}
+.social a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(32,87,68,.3);padding-bottom:1px;transition:color .2s}
+.social a:hover{color:#e3c47e}
+.flow{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
+.step{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:.8rem;padding:1.1rem;box-shadow:var(--shadow)}
+.step b{display:flex;width:2rem;height:2rem;border-radius:50%;align-items:center;justify-content:center;background:var(--accent);color:var(--accent-ink);font-family:var(--head);margin-bottom:.6rem}
+.step h3{font-size:1.05rem;margin-bottom:.3rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+@media(min-width:56rem){.flow{grid-template-columns:repeat(5,1fr)}.step:not(:last-child)::after{content:"";position:absolute;top:2.1rem;right:-1rem;width:1rem;height:2px;background:var(--accent);transform-origin:left}.js .step:not(:last-child)::after{transform:scaleX(0);transition:transform .5s .5s}.js .step.in:not(:last-child)::after{transform:none}}
+.contact .btns{gap:.6rem}
+footer a{color:var(--muted)}
+
+.nm{margin:1.3rem 0 1rem}.nm strong{display:block;font:700 1.35rem var(--head)}.nm span{color:var(--muted)}
+.portrait{position:relative;order:-1;justify-self:center;width:min(100%,19rem)}
+.portrait::before{content:"";position:absolute;inset:1rem -1rem -1rem 1rem;border:2px solid #b88746;border-radius:1.6rem;opacity:.55}
+.frame{position:relative;border-radius:1.6rem;overflow:hidden;box-shadow:0 28px 60px rgba(0,0,0,.32);aspect-ratio:1/1.08;background:linear-gradient(145deg,#b9c9b5,#d0ba8a)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.chip{position:absolute;display:flex;flex-direction:column;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:.8rem;padding:.6rem .9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);animation:bob 5s ease-in-out infinite}
+.chip b{font:800 1.5rem var(--head);line-height:1}.chip span{font-size:.8rem;color:var(--muted)}
+.c1{left:-.8rem;bottom:1.8rem}.c2{right:-.8rem;top:1.5rem;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media(min-width:56rem){.portrait{order:0;width:min(100%,24rem);justify-self:end;margin-right:1rem}.c1{left:-2rem}.c2{right:-1.5rem}}
+.demo{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+@media(min-width:56rem){.demo{grid-template-columns:1fr 1.15fr}}
+.demo .ledger{background:var(--bg);transform:none;box-shadow:none;border:1px solid var(--line)}
+.intro{margin-bottom:1.8rem;padding-left:1rem;border-left:3px solid #b88746}
+.who{margin:0 0 .6rem;font:800 clamp(1.6rem,3.2vw,2.1rem) var(--head);letter-spacing:-.01em;line-height:1.15}
+.what{margin:.25rem 0 .8rem;color:#e3c47e;font-weight:500;font-size:1.1rem}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem 1.1rem;align-items:center;color:var(--muted);font-size:.95rem}
+.loc{display:inline-flex;align-items:center;gap:.35rem}
+.intro .hello{margin:0;padding:.2rem .8rem;font-size:.9rem}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="nav"><div class="wrap">
+  <span class="brand">D. S. Chauhan</span>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></div>
+
+<main>
+<div class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <div>
+      <div class="intro"><p class="who">Deepak Singh Chauhan</p><div class="meta"><span class="hello"><i></i>Open to work</span></div></div>
+      <h1>I turn messy audit data into <span class="swap" aria-live="polite"><span id="word">reliable reports.</span></span></h1>
+      <p class="role">Data Analyst with 5+ years of hands-on work with large operational datasets: cleaning, validating and reconciling records, then turning them into KPI dashboards and MIS. My stack is Advanced Excel, SQL, Python (Pandas, NumPy), Power BI and VBA.</p>
+      <div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#projects">See my work</a></div>
+      <div class="social"><a href="https://www.linkedin.com/in/deepak-chauhan-b43170292" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/DeepakChauhan2000" target="_blank" rel="noopener">GitHub</a><a href="mailto:Deepak8076350176@gmail.com">Email</a></div>
+    </div>
+    <div class="portrait"><div class="frame"><img src="portrait.png" alt="Portrait of Deepak Singh Chauhan" width="400" height="400"></div><div class="chip c1"><b>5+</b><span>years in audit and analysis</span></div><div class="chip c2"><b>11</b><span>client engagements</span></div></div>
+  </div>
+</div>
+
+<section id="about" class="alt-bg"><div class="wrap">
+  <h2 class="rv">About</h2>
+  <p class="lead rv">I work where data quality decides the outcome. In audit projects one mismatched record can change what a client reports, so I validate first, reconcile every exception, and only then build the dashboards and MIS that show management what is on track and what needs attention. I hold a BCA and have trained in Data Analytics, Power BI, SQL, Python and Advanced Excel.</p>
+  <div class="stats">
+    <div class="stat rv"><b><span class="cnt" data-to="5">0</span>+</b><span>years in audit and analysis</span></div>
+    <div class="stat rv" style="--d:.12s"><b><span class="cnt" data-to="3">0</span></b><span>organisations led or served</span></div>
+    <div class="stat rv" style="--d:.24s"><b><span class="cnt" data-to="11">0</span></b><span>client engagements, pan-India</span></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2 class="rv">How I work with data</h2>
+  <div class="flow">
+    <div class="step rv"><b>1</b><h3>Collect</h3><p>Gather data from clients, field teams and multiple locations.</p></div>
+    <div class="step rv" style="--d:.1s"><b>2</b><h3>Clean</h3><p>Standardise raw records before any analysis starts.</p></div>
+    <div class="step rv" style="--d:.2s"><b>3</b><h3>Validate</h3><p>Reconcile book records against physical verification and flag mismatches.</p></div>
+    <div class="step rv" style="--d:.3s"><b>4</b><h3>Analyse</h3><p>Trend and variance analysis to surface exceptions.</p></div>
+    <div class="step rv" style="--d:.4s"><b>5</b><h3>Report</h3><p>KPI dashboards and MIS in Excel, Power BI and Python.</p></div>
+  </div>
+</div></section>
+
+<section id="demo" class="alt-bg"><div class="wrap demo">
+  <div><h2 class="rv">Reconciliation in practice</h2><p class="lead rv">Much of my work is this comparison at scale: book records on one side, physical verification on the other. Press Reconcile to see matched records, shortages, and excess physical assets flagged for investigation. The figures here are sample data for illustration.</p></div>
+  <div class="ledger" aria-label="Reconciliation example">
+      <div class="ledger-h"><strong>Asset register vs physical count</strong><small>Illustrative sample data</small></div>
+      <div class="scroll"><table>
+        <thead><tr><th>Asset</th><th class="n">Book</th><th class="n">Found</th><th class="n">Excess assets</th><th>Status</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <p class="tally" id="tally" aria-live="polite">Compare book records with the physical count to identify shortages and excess assets.</p>
+      <button class="btn" id="recon" type="button" style="background:var(--accent);border-color:var(--accent);color:var(--accent-ink)">Reconcile</button>
+    </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="rv">Experience</h2>
+  <ol class="tl">
+    <li class="rv"><div class="card">
+      <h3>Senior Executive, TRCC</h3>
+      <p class="when">2025 to present. Pan-India projects</p>
+      <ul>
+        <li>Manage scrap-lifting and stock-audit operations for Indus Towers across India, keeping structured operational data and reports.</li>
+        <li>Prepare and reconcile audit information and validate records to support accurate MIS and management reporting.</li>
+        <li>Coordinate with clients, field teams and multiple locations to collect, validate and consolidate data on time.</li>
+        <li>Use Excel analysis and automation to streamline recurring audit reporting.</li>
+      </ul>
+    </div></li>
+    <li class="rv"><div class="card">
+      <h3>Project Manager, Tagrobotech LLP</h3>
+      <p class="when">2024 to 2025. Pan-India projects</p>
+      <ul>
+        <li>Led fixed-asset audit projects for Aditya Birla Capital, Pramerica, Reckitt, Arvind Ltd., Ample, NephroPlus and CSB Bank.</li>
+        <li>Managed large datasets from asset and stock audits: validation, reconciliation and reporting.</li>
+        <li>Built project MIS and dashboards to track progress, exceptions, performance and completion status.</li>
+        <li>Coordinated teams, client communication, resources and schedules for timely delivery.</li>
+      </ul>
+    </div></li>
+    <li class="rv"><div class="card">
+      <h3>Team Lead, Fixed Asset Audit, Vasudeva & Company</h3>
+      <p class="when">2021 to 2024</p>
+      <ul>
+        <li>Conducted fixed-asset audits for Park Hospital across India and led audit teams for Max Hospital and Fortis Hospital.</li>
+        <li>Analysed asset records and physical-verification data to find mismatches, exceptions and reconciliation needs.</li>
+        <li>Kept reporting accurate under tight deadlines and supported consolidated management reports.</li>
+      </ul>
+    </div></li>
+  </ol>
+</div></section>
+
+<section id="skills" class="alt-bg"><div class="wrap">
+  <h2 class="rv">Skills</h2>
+  <div class="skills">
+    <div class="tile rv"><h3>Data analysis</h3><p>Advanced Excel, SQL / MySQL, Python, Pandas, NumPy</p></div>
+    <div class="tile rv" style="--d:.08s"><h3>BI and visualisation</h3><p>Power BI, dashboard development, KPI reporting, MIS reporting</p></div>
+    <div class="tile rv" style="--d:.16s"><h3>Excel and automation</h3><p>XLOOKUP, Pivot Tables, data cleaning, data validation, VBA, Python-based Excel automation</p></div>
+    <div class="tile rv" style="--d:.24s"><h3>Analytics operations</h3><p>Data reconciliation, audit data analysis, trend and variance analysis, reporting</p></div>
+    <div class="tile rv" style="--d:.32s"><h3>Working style</h3><p>Project coordination, resource planning, client coordination, team leadership</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="rv">Projects and practical work</h2>
+  <p class="project-note rv">Illustrative previews of the workflows and dashboards; no client data is shown.</p>
+  <div class="proj">
+    <div class="tile rv">
+      <svg class="project-visual" viewBox="0 0 640 280" role="img" aria-label="Illustrative Python data automation workflow">
+        <rect x="1" y="1" width="638" height="278" rx="18" fill="#f4f0e6"/>
+        <text x="30" y="42" fill="#667166" font-size="16" font-family="sans-serif" font-weight="700">AUTOMATED DATA WORKFLOW</text>
+        <g font-family="sans-serif">
+          <rect x="30" y="78" width="166" height="142" rx="14" fill="#fffefa" stroke="#d8e1d6" stroke-width="2"/>
+          <circle cx="60" cy="111" r="16" fill="#e9eee5"/><text x="60" y="117" text-anchor="middle" fill="#205744" font-size="16" font-weight="700">1</text>
+          <text x="52" y="158" fill="#28342c" font-size="19" font-weight="700">Raw data</text><text x="52" y="188" fill="#667166" font-size="15">Excel files</text>
+          <rect x="237" y="78" width="166" height="142" rx="14" fill="#fffefa" stroke="#e6d8bb" stroke-width="2"/>
+          <circle cx="267" cy="111" r="16" fill="#f0e3c8"/><text x="267" y="117" text-anchor="middle" fill="#785821" font-size="16" font-weight="700">2</text>
+          <text x="259" y="158" fill="#28342c" font-size="19" font-weight="700">Validate</text><text x="259" y="188" fill="#667166" font-size="15">Clean and reconcile</text>
+          <rect x="444" y="78" width="166" height="142" rx="14" fill="#fffefa" stroke="#d8e1d6" stroke-width="2"/>
+          <circle cx="474" cy="111" r="16" fill="#e9eee5"/><text x="474" y="117" text-anchor="middle" fill="#205744" font-size="16" font-weight="700">3</text>
+          <text x="466" y="158" fill="#28342c" font-size="19" font-weight="700">MIS report</text><text x="466" y="188" fill="#667166" font-size="15">Ready to review</text>
+        </g>
+        <path d="M202 148h26m-8-8 8 8-8 8m191-8h26m-8-8 8 8-8 8" fill="none" stroke="#b88746" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3>Excel automation with Python</h3><p>Python projects that take over repetitive data processing, reconciliation and MIS reporting, reducing manual effort.</p>
+    </div>
+    <div class="tile rv" style="--d:.08s">
+      <svg class="project-visual" viewBox="0 0 640 280" role="img" aria-label="Illustrative audit performance dashboard">
+        <rect x="1" y="1" width="638" height="278" rx="18" fill="#f4f0e6"/><rect x="20" y="20" width="600" height="240" rx="14" fill="#fffefa"/>
+        <text x="42" y="54" fill="#28342c" font-size="19" font-family="sans-serif" font-weight="700">AUDIT PERFORMANCE</text>
+        <g font-family="sans-serif">
+          <rect x="42" y="72" width="155" height="46" rx="8" fill="#f4f0e6"/><text x="56" y="92" fill="#667166" font-size="12">AUDITS</text><text x="56" y="110" fill="#205744" font-size="16" font-weight="700">Monthly view</text>
+          <rect x="210" y="72" width="155" height="46" rx="8" fill="#eaf0e8"/><text x="224" y="92" fill="#667166" font-size="12">VARIANCES</text><text x="224" y="110" fill="#785821" font-size="16" font-weight="700">Exception review</text>
+          <rect x="378" y="72" width="155" height="46" rx="8" fill="#f4f0e6"/><text x="392" y="92" fill="#667166" font-size="12">PROJECT STATUS</text><text x="392" y="110" fill="#205744" font-size="16" font-weight="700">Progress tracking</text>
+        </g>
+        <path d="M58 226H582M58 192H582M58 158H582" stroke="#e2dfd5" stroke-width="2"/>
+        <g fill="#a9bea9"><rect x="88" y="184" width="42" height="42" rx="5"/><rect x="174" y="163" width="42" height="63" rx="5"/><rect x="260" y="176" width="42" height="50" rx="5"/></g>
+        <g fill="#c5a36d"><rect x="346" y="146" width="42" height="80" rx="5"/><rect x="432" y="166" width="42" height="60" rx="5"/><rect x="518" y="135" width="42" height="91" rx="5"/></g>
+      </svg>
+      <h3>Audit performance dashboard</h3><p>Management dashboard that puts auditor-wise history, monthly and yearly performance, variance and project status in one view.</p>
+    </div>
+    <div class="tile rv" style="--d:.16s">
+      <svg class="project-visual" viewBox="0 0 640 280" role="img" aria-label="Illustrative Excel and VBA reporting workbook">
+        <rect x="1" y="1" width="638" height="278" rx="18" fill="#eaf0e8"/><rect x="30" y="28" width="580" height="224" rx="12" fill="#fffefa" stroke="#d9e1d5" stroke-width="2"/>
+        <rect x="30" y="28" width="580" height="42" rx="12" fill="#205744"/><path d="M30 58h580v12H30z" fill="#205744"/>
+        <text x="50" y="55" fill="#fffefa" font-size="17" font-family="sans-serif" font-weight="700">MONTHLY MIS WORKBOOK</text>
+        <rect x="45" y="83" width="550" height="28" rx="5" fill="#f4f0e6"/><text x="61" y="102" fill="#205744" font-size="15" font-family="sans-serif" font-weight="700">ƒx</text><text x="91" y="102" fill="#667166" font-size="14" font-family="sans-serif">Validated report fields and formulas</text>
+        <g stroke="#e3dfd2" stroke-width="2">
+          <path d="M45 124h550M45 158h550M45 192h550M45 226h550M45 124v102M177 124v102M309 124v102M441 124v102M595 124v102"/>
+        </g>
+        <rect x="47" y="126" width="128" height="30" rx="3" fill="#e9eee5"/><rect x="311" y="160" width="128" height="30" rx="3" fill="#e9eee5"/>
+        <g fill="#667166"><circle cx="69" cy="141" r="5"/><circle cx="201" cy="175" r="5"/><circle cx="465" cy="209" r="5"/></g>
+      </svg>
+      <h3>Excel and VBA MIS automation</h3><p>Recurring data-processing and reporting workflows automated with Excel and VBA, cutting manual reporting effort.</p>
+    </div>
+    <div class="tile rv" style="--d:.24s">
+      <svg class="project-visual" viewBox="0 0 640 280" role="img" aria-label="Illustrative book-to-physical asset reconciliation">
+        <rect x="1" y="1" width="638" height="278" rx="18" fill="#f4f0e6"/>
+        <g font-family="sans-serif">
+          <rect x="28" y="32" width="238" height="214" rx="12" fill="#fffefa" stroke="#d8e1d6" stroke-width="2"/>
+          <text x="50" y="63" fill="#205744" font-size="17" font-weight="700">BOOK REGISTER</text>
+          <text x="52" y="105" fill="#667166" font-size="15">Asset A</text><text x="220" y="105" text-anchor="end" fill="#28342c" font-size="15">12</text>
+          <text x="52" y="145" fill="#667166" font-size="15">Asset B</text><text x="220" y="145" text-anchor="end" fill="#28342c" font-size="15">40</text>
+          <text x="52" y="185" fill="#667166" font-size="15">Asset C</text><text x="220" y="185" text-anchor="end" fill="#28342c" font-size="15">3</text>
+          <rect x="374" y="32" width="238" height="214" rx="12" fill="#fffefa" stroke="#e6d8bb" stroke-width="2"/>
+          <text x="396" y="63" fill="#785821" font-size="17" font-weight="700">PHYSICAL COUNT</text>
+          <text x="398" y="105" fill="#667166" font-size="15">Asset A</text><text x="566" y="105" text-anchor="end" fill="#39714e" font-size="15">12 matched</text>
+          <text x="398" y="145" fill="#667166" font-size="15">Asset B</text><text x="566" y="145" text-anchor="end" fill="#a84935" font-size="15">38 found</text>
+          <text x="398" y="185" fill="#667166" font-size="15">Asset C</text><text x="566" y="185" text-anchor="end" fill="#205744" font-size="15">4 found</text>
+        </g>
+        <path d="M282 137h76m-16-16 16 16-16 16" fill="none" stroke="#b88746" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3>Data cleaning and reconciliation</h3><p>Operational datasets from audit activities cleaned, validated and reconciled before final reporting.</p>
+    </div>
+    <div class="tile rv" style="--d:.32s">
+      <svg class="project-visual" viewBox="0 0 640 280" role="img" aria-label="Illustrative operational KPI report">
+        <rect x="1" y="1" width="638" height="278" rx="18" fill="#eaf0e8"/><rect x="22" y="22" width="596" height="236" rx="14" fill="#fffefa"/>
+        <text x="44" y="55" fill="#28342c" font-size="19" font-family="sans-serif" font-weight="700">OPERATIONS OVERVIEW</text>
+        <g font-family="sans-serif" font-size="12" font-weight="700">
+          <rect x="44" y="72" width="160" height="42" rx="8" fill="#f4f0e6"/><text x="58" y="98" fill="#205744">PROGRESS</text>
+          <rect x="220" y="72" width="160" height="42" rx="8" fill="#eaf0e8"/><text x="234" y="98" fill="#785821">EXCEPTIONS</text>
+          <rect x="396" y="72" width="160" height="42" rx="8" fill="#f4f0e6"/><text x="410" y="98" fill="#205744">RESOURCES</text>
+        </g>
+        <path d="M58 221H580M58 187H580M58 153H580" stroke="#e2dfd5" stroke-width="2"/>
+        <path d="M76 204 164 180 252 192 340 145 428 163 516 126" fill="none" stroke="#205744" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#b88746"><circle cx="76" cy="204" r="6"/><circle cx="164" cy="180" r="6"/><circle cx="252" cy="192" r="6"/><circle cx="340" cy="145" r="6"/><circle cx="428" cy="163" r="6"/><circle cx="516" cy="126" r="6"/></g>
+      </svg>
+      <h3>Operational KPI reporting</h3><p>Structured MIS views for project progress, exceptions, resource utilisation and completion tracking.</p>
+    </div>
+    <div class="tile rv" style="--d:.4s">
+      <video class="project-video" controls preload="metadata" playsinline aria-label="Video walkthrough of Indus Towers complete audit-control automation"><source src="sample.mp4" type="video/mp4">Your browser does not support MP4 video playback.</video>
+      <h3>Indus Towers complete audit-control automation</h3><p>Video walkthrough of the complete audit-control automation for Indus Towers.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="clients" class="alt-bg"><div class="wrap">
+  <h2 class="rv">Clients I have worked with</h2></div>
+  <div class="marq rv"><div class="track" id="track"></div></div>
+</section>
+
+<section id="education"><div class="wrap">
+  <h2 class="rv">Education</h2>
+  <p class="lead rv"><strong>Bachelor of Computer Applications (BCA)</strong>, Maharshi Dayanand University (MDU), 2021. Additional training and certifications in Data Analytics, Power BI, SQL, Python and Advanced Excel.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2 class="rv">Let’s talk</h2>
+  <p class="rv">Open to Data Analyst, MIS and reporting roles. Based in Gurgaon, Haryana.</p>
+  <div class="btns rv">
+    <a class="btn" href="mailto:Deepak8076350176@gmail.com">Email Deepak</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/deepak-chauhan-b43170292" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn alt" href="https://github.com/DeepakChauhan2000" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+</main>
+<footer>© Deepak Singh Chauhan. Gurgaon, Haryana. <a href="https://www.linkedin.com/in/deepak-chauhan-b43170292" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/DeepakChauhan2000" target="_blank" rel="noopener">GitHub</a></footer>
+
+<script>
+document.documentElement.classList.add("js");
+(function(){
+var still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* scroll progress */
+var bar=document.getElementById("bar");
+function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform="scaleX("+(h>0?scrollY/h:0)+")"}
+addEventListener("scroll",prog,{passive:true});prog();
+/* rotating words */
+var words=["reliable reports.","clear dashboards.","faster decisions.","automated MIS."],wi=0,w=document.getElementById("word");
+if(!still)setInterval(function(){wi=(wi+1)%words.length;var n=w.cloneNode();n.removeAttribute("id");n.textContent=words[wi];w.parentNode.replaceChild(n,w);w=n},2600);
+/* marquee */
+var cl=["Indus Towers","Aditya Birla Capital","Pramerica","Reckitt","Arvind Ltd.","Ample","NephroPlus","CSB Bank","Park Hospital","Max Hospital","Fortis Hospital"],tk=document.getElementById("track");
+cl.concat(cl).forEach(function(c){var s=document.createElement("span");s.textContent=c;tk.appendChild(s)});
+/* reveal + count up */
+function count(el){var to=+el.dataset.to,t0=null;if(still){el.textContent=to;return}
+ function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll(".cnt").forEach(count);io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+/* ledger */
+var data=[["Laptop, Dell","12","12"],["Office chair","40","38"],["Server rack","3","4"],["Hospital bed","25","25"],["Printer","8","7"],["Workstation","30","30"]];
+var body=document.getElementById("rows"),tally=document.getElementById("tally"),btn=document.getElementById("recon");
+function render(done){
+ body.innerHTML="";
+ data.forEach(function(r,i){var tr=document.createElement("tr"),d=+r[2]-+r[1],excess=Math.max(d,0),st="";
+  tr.style.animationDelay=(i*.09)+"s";
+  if(done){tr.className=d?"var":"ok";st=d>0?"Excess":d<0?"Not found":"Matched"}
+  tr.innerHTML="<td>"+r[0]+"</td><td class=\"n\">"+r[1]+"</td><td class=\"n\">"+r[2]+"</td><td class=\"n"+(excess?" excess":"")+"\">"+excess+"</td><td class=\"st\">"+st+"</td>";
+  body.appendChild(tr)})}
+render(false);
+btn.addEventListener("click",function(){
+ var done=btn.getAttribute("data-done")!=="1";render(done);
+ btn.setAttribute("data-done",done?"1":"0");btn.textContent=done?"Reset":"Reconcile";
+ if(done){var excesses=data.filter(function(r){return +r[2]>+r[1]}).length,missing=data.filter(function(r){return +r[2]<+r[1]}).length,matched=data.length-excesses-missing;tally.textContent=matched+" matched, "+missing+" not found, "+excesses+" excess to investigate."}
+ else tally.textContent="Compare book records with the physical count to identify shortages and excess assets."});
+})();
+</script>
+</body>
+</html>
